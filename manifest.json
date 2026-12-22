@@ -1,0 +1,32 @@
+{
+  "name": "NotaFlow — Pembukuan & Scan Nota",
+  "short_name": "NotaFlow",
+  "description": "Catat keuangan & scan nota otomatis untuk pribadi, keluarga, dan UMKM.",
+  "lang": "id",
+  "start_url": "./index.html#/dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1C1B2B",
+  "theme_color": "#1C1B2B",
+  "categories": ["finance", "business", "productivity"],
+  "icons": [
+    { "src": "./img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Scan Nota", "short_name": "Scan", "url": "./index.html#/scan", "icons": [{ "src": "./img/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Kotak Masuk Nota", "short_name": "Kotak Masuk", "url": "./index.html#/kotak-masuk", "icons": [{ "src": "./img/icon-192.png", "sizes": "192x192" }] }
+  ],
+  "share_target": {
+    "action": "./bagikan",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "judul",
+      "text": "teks",
+      "files": [{ "name": "foto", "accept": ["image/jpeg", "image/png", "image/heic", "image/heif", "image/webp", "application/pdf", ".jpg", ".jpeg", ".png", ".heic", ".pdf"] }]
+    }
+  }
+}

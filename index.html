@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>NotaFlow · Pembukuan & Scan Nota</title>
+  <meta name="description" content="Catat keuangan pribadi, keluarga, dan UMKM dengan scan nota otomatis. Dashboard, analisa, dan laporan PDF.">
+  <meta name="theme-color" content="#1C1B2B">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="NotaFlow">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" href="./img/favicon.png">
+  <link rel="apple-touch-icon" href="./img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="./css/style.css?v=1.0.0">
+  <script src="./js/config.js?v=1.0.0"></script>
+  <script>
+    /* Mode demo: dimuat HANYA bila URL server belum diisi, atau alamat diberi ?demo=1 */
+    (function () {
+      var c = window.CONFIG || {};
+      if (c.GAS_API_URL && !/[?&]demo=1/.test(location.search)) return;
+      window.DemoSiap = new Promise(function (ok, gagal) {
+        var f = ['./js/demo-sim.js', './js/demo-backend.js', './js/demo.js'], i = 0;
+        (function n() {
+          if (i >= f.length) return window.DemoServer ? window.DemoServer.siap.then(ok, gagal) : gagal(new Error('DemoServer tidak tersedia'));
+          var s = document.createElement('script'); s.src = f[i++] + '?v=1.0.0';
+          s.onload = n; s.onerror = function () { gagal(new Error('Gagal memuat ' + s.src)); };
+          document.head.appendChild(s);
+        })();
+      });
+    })();
+  </script>
+  <script defer src="./js/ikon.js?v=1.0.0"></script>
+  <script defer src="./js/inti.js?v=1.0.0"></script>
+  <script defer src="./js/grafik.js?v=1.0.0"></script>
+  <script defer src="./js/toko.js?v=1.0.0"></script>
+  <script defer src="./js/hal-utama.js?v=1.0.0"></script>
+  <script defer src="./js/hal-nota.js?v=1.0.0"></script>
+  <script defer src="./js/hal-admin.js?v=1.0.0"></script>
+  <script defer src="./js/app.js?v=1.0.0"></script>
+</head>
+<body>
+  <div id="muat" role="progressbar" aria-label="Memuat"></div>
+  <div id="app" class="app">
+    <div class="masuk"><div class="masuk-kartu"><div class="masuk-logo"><span class="logo-kotak"></span><div><b>NotaFlow</b><small>Pembukuan UMKM</small></div></div><p class="lead">Memuat…</p></div></div>
+  </div>
+  <div id="toast" aria-live="polite"></div>
+  <noscript><p style="color:#fff;padding:24px">NotaFlow membutuhkan JavaScript.</p></noscript>
+</body>
+</html>
