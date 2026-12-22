@@ -5,7 +5,7 @@
  *  • Share target: foto yang dibagikan dari WA/Galeri → halaman Scan
  * Naikkan VERSI setiap rilis. */
 var VERSI = 'notaflow-1.0.0';
-var ASET = ['./', './index.html', './manifest.json', './css/style.css?v=1.0.0', './js/config.js?v=1.0.0', './js/ikon.js?v=1.0.0', './js/inti.js?v=1.0.0', './js/grafik.js?v=1.0.0',
+var ASET = ['./', './index.html', './manifest.json', './css/style.css?v=1.0.1', './js/config.js?v=1.0.0', './js/ikon.js?v=1.0.0', './js/inti.js?v=1.0.0', './js/grafik.js?v=1.0.0',
   './js/toko.js?v=1.0.0', './js/hal-utama.js?v=1.0.0', './js/hal-nota.js?v=1.0.0', './js/hal-admin.js?v=1.0.0', './js/app.js?v=1.0.0',
   './img/logo.webp', './img/logo-mark.webp', './img/icon-192.png', './img/favicon.png'];
 

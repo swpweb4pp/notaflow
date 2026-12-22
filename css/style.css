@@ -640,3 +640,8 @@ table.tabel { width: 100%; border-collapse: collapse; min-width: 720px; }
 }
 @media (min-width: 768px) { .hanya-hp { display: none !important; } }
 @media (max-width: 767px) { .hanya-desktop { display: none !important; } }
+@media (min-width: 900px) {
+  .masuk-kartu { width: min(760px, 100%); padding: 56px 56px 48px; }
+  .masuk-logo b { font-size: 36px; }
+  .masuk-kartu .lead { font-size: 18px; max-width: 440px; }
+}
